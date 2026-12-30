@@ -1,0 +1,13 @@
+name: "spf-dmarc-bimi-bulk-auditor"
+description: "Audit any domain's SPF 10-lookup budget, DMARC policy, MTA-STS, BIMI & TLS posture."
+inputs:
+  domain:
+    description: "Target domain to inspect"
+    required: true
+    default: "cloudflare.com"
+runs:
+  using: "composite"
+  steps:
+    - name: Run spf-dmarc-bimi-bulk-auditor CLI
+      shell: bash
+      run: python "${{ github.action_path }}/cli.py" "${{ inputs.domain }}"
