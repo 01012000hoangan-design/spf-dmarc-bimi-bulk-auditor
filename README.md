@@ -2,7 +2,7 @@
 
 > Zero-dep SPF 10-lookup, DMARC, MTA-STS & BIMI auditor CLI + GitHub Action for IT MSPs & email ops, with daily-refreshed 20-row B2B benchmark CSV.
 
-**Last sample refresh:** `2026-12-31` • **Runtime:** `0%` AI deterministic • **Privacy:** `0%` personal PII (public registries only)
+**Last sample refresh:** `2027-01-01` • **Runtime:** `0%` AI deterministic • **Privacy:** `0%` personal PII (public registries only)
 
 ---
 

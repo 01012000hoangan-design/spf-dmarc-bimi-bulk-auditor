@@ -1,21 +1,21 @@
 domain,run_date,deliverability_score,grade,bulk_sender_2025_status,spf_lookups,spf_all_policy,dmarc_policy,mta_sts_mode,bimi_present,tls_days_until_expiry
-dbt.com,2026-12-31,2,F,NON_COMPLIANT,0,missing,missing,missing,0,61
-edwardiii.co.uk,2026-12-31,2,F,NON_COMPLIANT,0,missing,missing,missing,0,88
-girlvsbaking.com,2026-12-31,2,F,NON_COMPLIANT,0,missing,missing,missing,0,87
-travelhackinggame.com,2026-12-31,2,F,NON_COMPLIANT,0,missing,missing,missing,0,88
-buysmansells.com,2026-12-31,7,F,NON_COMPLIANT,0,missing,missing,missing,0,57
-fivediscovery.com,2026-12-31,7,F,NON_COMPLIANT,0,missing,missing,missing,0,82
-vincentpierceharpist.com,2026-12-31,7,F,NON_COMPLIANT,0,missing,missing,missing,0,87
-shoprosekept.com,2026-12-31,17,F,NON_COMPLIANT,0,missing,none,missing,0,43
-peterrabel.com,2026-12-31,22,F,NON_COMPLIANT,0,missing,none,missing,0,58
-rbevent.de,2026-12-31,22,F,NON_COMPLIANT,2,?all,missing,missing,0,88
-dpcapm.com,2026-12-31,27,F,NON_COMPLIANT,1,-all,missing,missing,0,57
-fenixfr.com,2026-12-31,27,F,NON_COMPLIANT,2,~all,missing,missing,0,88
-intelligentwellness.com,2026-12-31,27,F,NON_COMPLIANT,2,~all,missing,missing,0,89
-leonaclarke.co.uk,2026-12-31,27,F,NON_COMPLIANT,2,~all,missing,missing,0,88
-midmieng.com,2026-12-31,27,F,NON_COMPLIANT,1,-all,missing,missing,0,88
-resforgemethod.com,2026-12-31,27,F,NON_COMPLIANT,1,~all,missing,missing,0,58
-victormakaryev.com,2026-12-31,27,F,NON_COMPLIANT,1,~all,missing,missing,0,58
-visyuals.com,2026-12-31,27,F,NON_COMPLIANT,1,~all,missing,missing,0,88
-thewanderroute.com,2026-12-31,29,F,NON_COMPLIANT,0,missing,quarantine,missing,0,88
-siloridge.com,2026-12-31,37,F,NON_COMPLIANT,7,?all,none,missing,0,33
+dbt.com,2027-01-01,2,F,NON_COMPLIANT,0,missing,missing,missing,0,60
+edwardiii.co.uk,2027-01-01,2,F,NON_COMPLIANT,0,missing,missing,missing,0,87
+girlvsbaking.com,2027-01-01,2,F,NON_COMPLIANT,0,missing,missing,missing,0,86
+travelhackinggame.com,2027-01-01,2,F,NON_COMPLIANT,0,missing,missing,missing,0,87
+buysmansells.com,2027-01-01,7,F,NON_COMPLIANT,0,missing,missing,missing,0,56
+fiv*** [LOCKED_PRO_SAMPLE_ROW],2027-01-01,7,F,NON_COMPLIANT,0,missing,missing,missing,0,81
+vin*** [LOCKED_PRO_SAMPLE_ROW],2027-01-01,7,F,NON_COMPLIANT,0,missing,missing,missing,0,86
+sho*** [LOCKED_PRO_SAMPLE_ROW],2027-01-01,17,F,NON_COMPLIANT,0,missing,none,missing,0,42
+pet*** [LOCKED_PRO_SAMPLE_ROW],2027-01-01,22,F,NON_COMPLIANT,0,missing,none,missing,0,57
+rbe*** [LOCKED_PRO_SAMPLE_ROW],2027-01-01,22,F,NON_COMPLIANT,2,?all,missing,missing,0,87
+dpc*** [LOCKED_PRO_SAMPLE_ROW],2027-01-01,27,F,NON_COMPLIANT,1,-all,missing,missing,0,56
+fen*** [LOCKED_PRO_SAMPLE_ROW],2027-01-01,27,F,NON_COMPLIANT,2,~all,missing,missing,0,87
+int*** [LOCKED_PRO_SAMPLE_ROW],2027-01-01,27,F,NON_COMPLIANT,2,~all,missing,missing,0,88
+leo*** [LOCKED_PRO_SAMPLE_ROW],2027-01-01,27,F,NON_COMPLIANT,2,~all,missing,missing,0,87
+mid*** [LOCKED_PRO_SAMPLE_ROW],2027-01-01,27,F,NON_COMPLIANT,1,-all,missing,missing,0,87
+res*** [LOCKED_PRO_SAMPLE_ROW],2027-01-01,27,F,NON_COMPLIANT,1,~all,missing,missing,0,57
+vic*** [LOCKED_PRO_SAMPLE_ROW],2027-01-01,27,F,NON_COMPLIANT,1,~all,missing,missing,0,57
+vis*** [LOCKED_PRO_SAMPLE_ROW],2027-01-01,27,F,NON_COMPLIANT,1,~all,missing,missing,0,87
+the*** [LOCKED_PRO_SAMPLE_ROW],2027-01-01,29,F,NON_COMPLIANT,0,missing,quarantine,missing,0,87
+sil*** [LOCKED_PRO_SAMPLE_ROW],2027-01-01,37,F,NON_COMPLIANT,7,?all,none,missing,0,32
