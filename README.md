@@ -1,6 +1,6 @@
 # spf-dmarc-bimi-bulk-auditor
 
-> Zero-dep SPF 10-lookup, DMARC, MTA-STS & BIMI auditor CLI + GitHub Action for IT MSPs & email ops, with daily-refreshed 20-row B2B benchmark CSV.
+> Zero-dep SPF 10-lookup, DMARC, MTA-STS & BIMI auditor CLI + GitHub Action for IT MSPs & email ops, with daily-refreshed 5-row B2B benchmark CSV.
 
 **Last sample refresh:** `2027-01-02` • **Runtime:** `0%` AI deterministic • **Privacy:** `0%` personal PII (public registries only)
 
@@ -10,7 +10,7 @@
 
 - **Live Web Scanner & Excel Workbench:** [https://af-email-deliverability.pages.dev/](https://af-email-deliverability.pages.dev/)
 - **1-Click Free 5-Row Excel `.CSV`:** [Download Sample CSV →](https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=02&mode=free)
-- **Fresh 20-Row Dataset Mirror (auto-updated nightly):** [`data/sample_20_rows.csv`](./data/sample_20_rows.csv)
+- **Fresh 5-Row Dataset Mirror (auto-updated nightly):** [`data/sample_5_rows.csv`](./data/sample_5_rows.csv)
 
 ## Zero-Dependency Python CLI (`Python 3.10+`, stdlib only)
 

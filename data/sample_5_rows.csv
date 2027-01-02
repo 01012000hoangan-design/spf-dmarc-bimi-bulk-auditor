@@ -1,0 +1,6 @@
+domain,run_date,deliverability_score,grade,bulk_sender_2025_status,spf_lookups,spf_all_policy,dmarc_policy,mta_sts_mode,bimi_present,tls_days_until_expiry
+dbt.com,2027-01-01,2,F,NON_COMPLIANT,0,missing,missing,missing,0,60
+edwardiii.co.uk,2027-01-01,2,F,NON_COMPLIANT,0,missing,missing,missing,0,87
+girlvsbaking.com,2027-01-01,2,F,NON_COMPLIANT,0,missing,missing,missing,0,86
+travelhackinggame.com,2027-01-01,2,F,NON_COMPLIANT,0,missing,missing,missing,0,87
+buysmansells.com,2027-01-01,7,F,NON_COMPLIANT,0,missing,missing,missing,0,56
