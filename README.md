@@ -1,6 +1,6 @@
 # spf-dmarc-bimi-bulk-auditor
 
-> Zero-dep SPF 10-lookup, DMARC, MTA-STS & BIMI auditor CLI + GitHub Action for IT MSPs & email ops, with daily-refreshed 5-row B2B benchmark CSV.
+> AveraField · MailAuth — Zero-dep SPF 10-lookup, DMARC, MTA-STS & BIMI auditor CLI + GitHub Action for IT MSPs & email ops, with daily 5-row CSV.
 
 **Last sample refresh:** `2027-01-02` • **Runtime:** `0%` AI deterministic • **Privacy:** `0%` personal PII (public registries only)
 
